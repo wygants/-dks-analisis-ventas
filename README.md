@@ -11,7 +11,7 @@ proyecto-base/
 ├── .env.example
 ├── .github/workflows/ci.yml   # CI automático en cada Pull Request
 ├── alumnos/.gitkeep           # Carpeta para el ejercicio de Fork + PR
-├── data/ventas_ejemplo.csv    # Muestra pequeña con filas sucias a propósito
+├── data/ventas_ejemplo.csv    # Muestra pequeña con TEST filas sucias a propósito
 ├── notebooks/01_exploracion.ipynb
 ├── src/
 │   ├── limpieza.py
