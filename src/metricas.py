@@ -18,5 +18,5 @@ if __name__ == "__main__":
     ruta_csv = Path(__file__).resolve().parents[1] / "data" / "ventas_ejemplo.csv"
     datos = cargar_ventas(str(ruta_csv))
     print(f"Registros válidos: {len(datos)}")
-    print(f"Ingresos totales:  {ingresos_totales(datos):.2f} EUR")
+    print(f"Ingresos totales (brutos):  {ingresos_totales(datos):.2f} EUR")
     print(f"Ticket medio:      {ticket_medio(datos):.2f} EUR")
