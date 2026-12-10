@@ -20,3 +20,4 @@ if __name__ == "__main__":
     print(f"Registros válidos: {len(datos)}")
     print(f"Facturación total (bruta): {ingresos_totales(datos):.2f} EUR")
     print(f"Ticket medio:  {ticket_medio(datos):.2f} EUR")
+#TODO
